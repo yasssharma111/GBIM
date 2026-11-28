@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1942.66" height="1932.63" viewBox="0 0 1942.66 1932.63" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Rectangle 92" filter="url(#filter0_f_0_4)">
+<path d="M737.63 966.316C737.63 840.016 840.016 737.63 966.315 737.63H976.348C1102.65 737.63 1205.03 840.016 1205.03 966.316C1205.03 1092.61 1102.65 1195 976.348 1195H966.315C840.016 1195 737.63 1092.61 737.63 966.316Z" fill="url(#paint0_radial_0_4)" fill-opacity="0.39"/>
+</g>
+<defs>
+<filter id="filter0_f_0_4" x="0" y="0" width="1942.66" height="1932.63" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="368.815" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<radialGradient id="paint0_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(10.621 995.588 -1017.43 10.4364 868.376 961.975)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFBDF1"/>
+<stop offset="1" stop-color="#FFF5F4"/>
+</radialGradient>
+</defs>
+</svg>

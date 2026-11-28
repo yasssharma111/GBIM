@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="3108" height="1014" viewBox="0 0 3108 1014" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_0_4" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="3108" height="1014">
+<rect id="Rectangle 240648959" width="3108" height="1014" fill="#0D0808"/>
+</mask>
+<g mask="url(#mask0_0_4)">
+<g id="Rectangle 87" filter="url(#filter0_f_0_4)">
+<path d="M785.564 1301.69C548.875 971.114 624.985 511.254 955.562 274.564C1286.14 37.8748 1746 113.985 1982.69 444.562L2252.55 821.468C2489.24 1152.04 2413.13 1611.9 2082.55 1848.59C1751.98 2085.28 1292.12 2009.17 1055.43 1678.6L785.564 1301.69Z" fill="url(#paint0_radial_0_4)" fill-opacity="0.39"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_4" x="135.743" y="-375.257" width="2766.63" height="2873.67" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="256.079" result="effect1_foregroundBlur_0_4"/>
+</filter>
+<radialGradient id="paint0_radial_0_4" cx="0" cy="0" r="1" gradientTransform="matrix(-889.797 532.526 -741.803 -1147.12 1813.2 874.522)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#350200"/>
+<stop offset="1" stop-color="#B62E28"/>
+</radialGradient>
+</defs>
+</svg>
